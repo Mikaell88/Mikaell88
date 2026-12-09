@@ -2,7 +2,7 @@
 
 🎓 Formado em Análise e Desenvolvimento de Sistemas   
 📚 Estudante de Engenharia Eletrônica no IFSC  
-💻 Desenvolvedor focado em Web, Dados e Tecnologia  
+💻 Estudante de Engenharia Eletrônica no IFSC e estagiário de P&D, com formação em ADS e interesse em sistemas embarcados e eletrônica de potência.  
 📍 Florianópolis - SC, Brasil
 
 ---
