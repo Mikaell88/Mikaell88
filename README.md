@@ -1,37 +1,21 @@
 # Olá, eu sou Mikael 👋
 
-🎓 Formado em Análise e Desenvolvimento de Sistemas   
-📚 Estudante de Engenharia Eletrônica no IFSC  
-💻 Estudante de Engenharia Eletrônica no IFSC e estagiário de P&D, com formação em ADS e interesse em sistemas embarcados e eletrônica de potência.  
-📍 Florianópolis - SC, Brasil
+Estudo Engenharia Eletrônica no IFSC, sou formado em Análise e Desenvolvimento de Sistemas (ADS) e estagio em Pesquisa e Desenvolvimento. Trabalho com testes de bancada e documentação técnica, com interesse em eletrônica de potência e sistemas embarcados.
 
----
+📍 Florianópolis, SC
 
-## 🚀 Tecnologias
+## Projetos em destaque
 
-- **Eletrônica e simulação:** Proteus e Tinkercad.
+- **[Esteira de triagem automática](https://mikaell88.github.io/minhapagina/#projetos)** — Projeto de Eletrônica Digital no IFSC. Desenvolvi a lógica de classificação de caixas e simulei o circuito no Proteus e no Tinkercad.
+- **[Au-migo](https://github.com/Mikaell88/Au-migo)** — TCC de ADS: plataforma web que conecta tutores de cães a passeadores, desenvolvida com React, NestJS e MongoDB.
+
+## Tecnologias e ferramentas
+
+- **Eletrônica e bancada:** Proteus, Tinkercad, testes de fontes, leitura de esquemas e datasheets.
 - **Embarcados (em estudo):** linguagem C e fundamentos de microcontroladores.
 - **Software e automação:** Python, JavaScript, HTML, CSS, React, Node.js e NestJS.
-- **Dados e versionamento:** SQL Server, NoSQL, Git e GitHub.
+- **Dados e versionamento:** SQL Server, MongoDB, Git e GitHub.
 
----
+## Links e contato
 
-## 📌 Projetos em destaque
-
-🔹 [Meu Portfólio](https://mikaell88.github.io/minhapagina/)  
-🔹 [Au-migo](https://github.com/Mikaell88/Au-migo)  
-🔹 [VoltarN3](https://github.com/Mikaell88/VoltarN3)  
-🔹 [API Teste](https://github.com/Mikaell88/apiteste)  
-🔹 [Busca SF](https://github.com/Mikaell88/buscasf)  
-🔹 [Página Aumigo](https://github.com/Mikaell88/paginaAumigo) 
-
----
-
-
-## 🌐 Contato
-
-🔗 [LinkedIn](https://www.linkedin.com/in/mikael-sousa-808b98298/)
-
-📧 Mikaelsby@outlook.com.br
-
-🌐 [Portfólio](https://mikaell88.github.io/minhapagina/)
+[Portfólio](https://mikaell88.github.io/minhapagina/) · [LinkedIn](https://www.linkedin.com/in/mikael-sousa-808b98298/) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8768497643095457) · [E-mail](mailto:Mikaelsby@outlook.com.br)
